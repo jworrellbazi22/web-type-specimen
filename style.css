@@ -1,0 +1,344 @@
+.wrapper {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(20);
+}
+
+.screen-1 {
+  background-color: #141414;
+  grid-column: 1/13;
+  grid-row: 1/2;
+  font-family: "Fraunces", serif;
+  font-size: 110px;
+  color: white;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 70,
+    "WONK" 1;
+  text-align: center;
+  
+  padding-top: 10%;
+  padding-bottom: 6%;
+}
+
+.screen-2 {
+  background-color: #FBA900;
+  grid-column: 1/13;
+  grid-row: 2/3;
+  font-family: "Fraunces", serif;
+  font-size: 40px;
+  color: black;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 100,
+    "WONK" 0;
+  text-align: left;
+}
+.text2 {
+  margin-top: 12%;
+  margin-bottom: 12%;
+  margin-left: auto;
+  margin-right: auto;
+  width: 31%;
+}
+
+.screen-3 {
+  background-color: white;
+  grid-column: 1/13;
+  grid-row: 3/4;
+  font-family: "Fraunces", serif;
+  font-size: 110px;
+  color: black;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: italic;
+  font-variation-settings:
+    "SOFT" 80,
+    "WONK" 1;
+  text-align: center;
+  padding: 8%;
+}
+
+.prop {
+  background-color: black;
+  grid-column: 1/13;
+  grid-row: 4;
+  font-family: "Fraunces", serif;
+  font-size: 40px;
+  color: white;
+  font-optical-sizing: 9;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 1;
+  text-align: center;
+  padding: 10px;
+}
+.soft {
+  background-color: #FBA900;
+  grid-column: 1/7;
+  grid-row: 5/7;
+  font-family: "Fraunces", serif;
+  font-size: 150px;
+  color: black;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: italic;
+  font-variation-settings:
+    "SOFT" 100,
+    "WONK" 0;
+  text-align: center;
+  padding: 20%;
+}
+.opsz {
+  background-color: white;
+  grid-column: 1/7;
+  grid-row: 7/9;
+  font-family: "Fraunces", serif;
+  font-size: 150px;
+  color: black;
+  font-optical-sizing: none;
+  font-weight: 600;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 1;
+  text-align: center;
+  padding: 20%;
+}
+.wght {
+  background-color: #141414;
+  grid-column: 7/13;
+  grid-row: 5/7;
+  font-family: "Fraunces", serif;
+  font-size: 150px;
+  color: white;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 0;
+  text-align: center;
+  padding: 20%
+}
+.wonk {
+  background-color: #FBA900;
+  grid-column: 7/13;
+  grid-row: ;
+  font-family: "Fraunces", serif;
+  font-size: 150px;
+  color: white;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: italic;
+  font-variation-settings:
+    "SOFT" 50,
+    "WONK" 1;
+  text-align: center;
+  padding: 20%
+}
+
+.screen-5a {
+  background-color: #141414;
+  grid-column: 1/7;
+  grid-row: 9;
+  font-family: "Fraunces", serif;
+  color: white;
+  font-style: normal;
+  font-size: 45px;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 1;
+  padding: 30% 10%;
+}
+.thin {
+  font-family: "Fraunces", serif;
+  font-style: normal;
+  font-size: 45px;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 1;
+  padding-bottom: 5%;
+}
+.light {
+  font-family: "Fraunces", serif;
+  font-style: normal;
+  font-size: 45px;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 1;
+  padding-bottom: 5%;
+}
+.regular {
+  font-family: "Fraunces", serif;
+  font-style: normal;
+  font-size: 45px;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 1;
+  padding-bottom: 5%;
+}
+.semibold {
+  font-family: "Fraunces", serif;
+  font-style: normal;
+  font-size: 45px;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 1;
+  padding-bottom: 5%;
+}
+.bold {
+  font-family: "Fraunces", serif;
+  font-style: normal;
+  font-size: 45px;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 1;
+  padding-bottom: 5%;
+}
+.black {
+  font-family: "Fraunces", serif;
+  font-style: normal;
+  font-size: 45px;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 1;
+}
+
+.screen-5b {
+  background-color: white;
+  grid-column: 7/13;
+  grid-row: 9;
+  font-family: "Fraunces", serif;
+  font-size: 40px;
+  color: black;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 1;
+  padding: 30% 10%;
+  text-align: right;
+}
+.thin-itl {
+  font-family: "Fraunces", serif;
+  font-style: normal;
+  font-size: 45px;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 1;
+  padding-bottom: 5%;
+}
+.light-itl {
+  font-family: "Fraunces", serif;
+  font-style: normal;
+  font-size: 45px;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 1;
+  padding-bottom: 5%;
+}
+.regular-itl {
+  font-family: "Fraunces", serif;
+  font-style: normal;
+  font-size: 45px;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 1;
+  padding-bottom: 5%;
+}
+.semibold-itl {
+  font-family: "Fraunces", serif;
+  font-style: normal;
+  font-size: 45px;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 1;
+  padding-bottom: 5%;
+}
+.bold-itl {
+  font-family: "Fraunces", serif;
+  font-style: normal;
+  font-size: 45px;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 1;
+  padding-bottom: 5%;
+}
+.black-itl {
+  font-family: "Fraunces", serif;
+  font-style: normal;
+  font-size: 45px;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 1;
+}
+
+.footborder {
+  background-color: black;
+  grid-column: 1/13;
+  grid-row: 10/11;
+  text-align: center;
+}
+.foot {
+  background-color: #FBA900;
+  grid-column: 1/13;
+  grid-row: 11/13;
+  font-family: "Fraunces", serif;
+  font-size: 40px;
+  color: black;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-variation-settings:
+    "SOFT" 0,
+    "WONK" 1;
+  text-align: center;
+  padding: 5% 0%;
+}
+
+
+a:link {
+  color: black;
+  font-weight: 400;
+  font-style: italic;
+}
+a:visited {
+  color: black;
+}
+a:hover {
+  color: white;
+}
